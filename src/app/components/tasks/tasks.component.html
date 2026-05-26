@@ -1,8 +1,23 @@
 <div class="mx-auto w-full max-w-6xl p-6 md:p-8">
 
-    <header class="mb-6">
-        <h1 class="text-2xl font-extrabold tracking-tight text-slate-900">My Tasks</h1>
-        <p class="text-sm font-medium text-slate-500 mt-1">Manage your daily goals and deliverables.</p>
+    <header class="mb-6 flex items-start justify-between">
+        <div>
+            <h1 class="text-2xl font-extrabold tracking-tight text-slate-900">My Tasks</h1>
+            <p class="text-sm font-medium text-slate-500 mt-1">
+                Manage your daily goals and deliverables.
+            </p>
+        </div>
+
+        @if (tasks.length) {
+        <button (click)="onClearTasks()"
+            class="inline-flex items-center gap-2 rounded-lg border border-slate-200 bg-white px-4 py-2 text-sm font-semibold text-slate-700 shadow-sm transition hover:bg-red-50 hover:text-red-600 hover:border-red-200">
+            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M3 6h18M8 6V4h8v2m-9 0l1 14a2 2 0 002 2h4a2 2 0 002-2l1-14" />
+            </svg>
+            Clear tasks
+        </button>
+        }
     </header>
 
     <app-add-task />

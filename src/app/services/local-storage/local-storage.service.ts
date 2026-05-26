@@ -39,7 +39,11 @@ export class LocalStorageService {
     this.storage?.removeItem(key);
   }
 
-  clear(): void {
+  clear(key: string): void {
+    this.storage?.removeItem(key);
+  }
+
+  clearAll(): void {
     this.storage?.clear();
   }
 

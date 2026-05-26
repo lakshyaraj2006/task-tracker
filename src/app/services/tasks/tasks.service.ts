@@ -47,4 +47,9 @@ export class TasksService {
     });
     this.saveTasks();
   }
+
+  clearTasks() {
+    this.localStorage.clear('task-tracker');
+    this.tasks = [];
+  }
 }

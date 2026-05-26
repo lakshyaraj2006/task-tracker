@@ -18,5 +18,7 @@ export class AddTaskComponent {
       body: this.enteredBody,
       dueDate: this.enteredDueDate
     })
+    this.enteredBody = '';
+    this.enteredDueDate = '';
   }
 }

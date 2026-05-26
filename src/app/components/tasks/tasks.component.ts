@@ -15,4 +15,8 @@ export class TasksComponent {
   get tasks() {
     return this.tasksService.tasks;
   }
+
+  onClearTasks() {
+    this.tasksService.clearTasks();
+  }
 }
